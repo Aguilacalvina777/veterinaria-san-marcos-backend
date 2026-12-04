@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: cl.duoc.veterinaria.AuthMeSecurityTest
--------------------------------------------------------------------------------
-Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.584 s -- in cl.duoc.veterinaria.AuthMeSecurityTest

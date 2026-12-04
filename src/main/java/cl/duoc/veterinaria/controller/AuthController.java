@@ -50,6 +50,7 @@ public class AuthController {
         );
 
         var usuario = usuarioRepository.findByUsername(req.username())
+                .or(() -> usuarioRepository.findByEmail(req.username()))
                 .orElseThrow(() -> new IllegalArgumentException("Usuario no encontrado"));
 
         String token = jwtService.crear(usuario);
@@ -71,6 +72,7 @@ public class AuthController {
         }
 
         var usuario = usuarioRepository.findByUsername(authentication.getName())
+                .or(() -> usuarioRepository.findByEmail(authentication.getName()))
                 .orElseThrow(() -> new IllegalArgumentException("Usuario no encontrado"));
 
         return ResponseEntity.ok(new UserInfoResponse(

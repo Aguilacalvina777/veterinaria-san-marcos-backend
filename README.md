@@ -8,16 +8,13 @@ Backend Spring Boot para el sistema de gestión de la Veterinaria San Marcos (Fo
 
 - Java JDK 21
 - Maven 3.9+
-- MariaDB/MySQL (XAMPP) en puerto 3306, o perfil H2
+- MariaDB/MySQL (XAMPP) en puerto 3306
 
 ## Ejecución
 
 ```bash
 # Con MySQL/MariaDB (XAMPP)
 mvn clean spring-boot:run
-
-# Con H2 (en memoria, sin XAMPP)
-mvn spring-boot:run -Dspring-boot.run.profiles=h2
 ```
 
 Accesible en **http://localhost:8080**
@@ -44,5 +41,5 @@ mvn test
 - Spring Boot 3.3.5, Java 21
 - Spring Security + JWT (JJWT 0.12.6)
 - Spring Data JPA + Hibernate
-- MySQL Connector + H2
+- MySQL Connector (MariaDB/MySQL)
 - Springdoc OpenAPI 2.6.0
